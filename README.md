@@ -19,3 +19,9 @@ You need Python 3, free from https://www.python.org. In a chapter's folder:
     python3 quiz.py
 
 On Windows, use `py quiz.py` instead.
+
+## Watch
+
+- [The full tutorial](https://www.youtube.com/watch?v=RCiWhJ7xdig)
+- [Python in Under a Minute](https://youtube.com/shorts/t50imF8G3FQ)
+- [More from Mug & Bug](https://www.youtube.com/@mugandbug)
